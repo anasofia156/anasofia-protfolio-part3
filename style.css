@@ -1,0 +1,14 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+body{margin:0;background:linear-gradient(#fff7fb,#ffeaf4);font-family:Poppins,sans-serif;color:#555}
+header{background:white;padding:18px;box-shadow:0 2px 12px rgba(0,0,0,.08);text-align:center;position:sticky;top:0}
+.logo{font-family:'Great Vibes',cursive;font-size:3rem;color:#ff69b4}
+nav a{margin:0 12px;color:#ff69b4;text-decoration:none;font-weight:600}
+.container{max-width:1100px;margin:auto;padding:40px}
+.card{background:white;border-radius:25px;padding:30px;box-shadow:0 4px 20px rgba(255,105,180,.15)}
+.center{text-align:center}
+.hero{width:320px;border-radius:25px;border:6px solid #ffd1e8}
+h1,h2{color:#ff69b4}
+.sparkle{font-size:1.4rem}
+img.cat{max-width:500px;width:100%;border-radius:30px;border:8px solid #ffd1e8}
+.btn{display:inline-block;background:#ff69b4;color:white;padding:12px 22px;border-radius:25px;text-decoration:none}
